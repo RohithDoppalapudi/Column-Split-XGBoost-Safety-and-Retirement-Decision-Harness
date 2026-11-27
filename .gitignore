@@ -1,0 +1,31 @@
+#venv/
+.venv/
+__pycache__/
+.env
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Local data and generated ML files
+data/
+datasets/
+*.csv
+*.parquet
+*.pkl
+*.joblib
+*.ubj
+
+# Other
+*.log
+*.zip
+node_modules/
+.DS_Store

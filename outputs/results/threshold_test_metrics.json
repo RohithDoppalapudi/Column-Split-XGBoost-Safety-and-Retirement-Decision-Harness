@@ -1,0 +1,7 @@
+{
+    "selected_threshold": 0.25,
+    "test_precision": 0.491588785046729,
+    "test_recall": 0.5950226244343891,
+    "test_f1_score": 0.5383828045035824,
+    "test_roc_auc": 0.7766685863744056
+}

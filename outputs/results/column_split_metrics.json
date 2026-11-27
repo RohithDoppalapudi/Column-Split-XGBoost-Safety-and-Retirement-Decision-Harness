@@ -1,0 +1,29 @@
+[
+    {
+        "model": "customer_profile",
+        "feature_count": 5,
+        "accuracy": 0.7782412814950775,
+        "precision": 0.42857142857142855,
+        "recall": 0.006787330316742082,
+        "f1_score": 0.013363028953229399,
+        "roc_auc": 0.6257477245484405
+    },
+    {
+        "model": "repayment_status",
+        "feature_count": 6,
+        "accuracy": 0.8189554480226932,
+        "precision": 0.6694796061884669,
+        "recall": 0.358974358974359,
+        "f1_score": 0.46735395189003437,
+        "roc_auc": 0.7392377596816775
+    },
+    {
+        "model": "financial_history",
+        "feature_count": 12,
+        "accuracy": 0.792257633906224,
+        "precision": 0.5918367346938775,
+        "recall": 0.19683257918552036,
+        "f1_score": 0.29541595925297115,
+        "roc_auc": 0.7152906175738579
+    }
+]

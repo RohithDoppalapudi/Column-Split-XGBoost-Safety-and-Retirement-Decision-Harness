@@ -1,0 +1,13 @@
+{
+    "baseline_threshold": 0.5,
+    "candidate_threshold": 0.25,
+    "f1_improved": true,
+    "recall_improved": true,
+    "roc_auc_within_tolerance": true,
+    "precision_decreased": true,
+    "recommendation": "PROMOTE_FOR_FURTHER_VALIDATION",
+    "explanation": "The tuned threshold policy improves F1-score and recall, while ROC-AUC remains within the allowed tolerance. It may proceed to additional validation.",
+    "requires_human_review": true,
+    "automatic_model_retirement": false,
+    "prototype_warning": "Research prototype only. This recommendation does not authorize deployment or real banking decisions."
+}

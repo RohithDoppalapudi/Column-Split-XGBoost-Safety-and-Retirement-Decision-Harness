@@ -1,0 +1,37 @@
+{
+    "checks": {
+        "dataset_exists": {
+            "status": "PASS",
+            "details": "data\\processed\\credit_default_cleaned.csv"
+        },
+        "model_exists": {
+            "status": "PASS",
+            "details": "models\\baseline_xgboost.pkl"
+        },
+        "target_column_exists": {
+            "status": "PASS",
+            "details": "DEFAULT target column is present."
+        },
+        "target_labels_valid": {
+            "status": "PASS",
+            "details": "Observed target values: [0, 1]"
+        },
+        "no_missing_values": {
+            "status": "PASS",
+            "details": "Missing values found: 0"
+        },
+        "numeric_values_finite": {
+            "status": "PASS",
+            "details": "Numeric columns contain no NaN or infinite values."
+        },
+        "prediction_probabilities_valid": {
+            "status": "PASS",
+            "details": "Probabilities are finite and within [0, 1]."
+        },
+        "predictions_binary": {
+            "status": "PASS",
+            "details": "Observed prediction labels: [0, 1]"
+        }
+    },
+    "overall_status": "PASS"
+}
